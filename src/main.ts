@@ -1,0 +1,16 @@
+// main.ts
+import { bootstrapApplication } from '@angular/platform-browser';
+import { importProvidersFrom } from '@angular/core';
+import { HttpClientModule } from '@angular/common/http'; // Import para APIs/servicios
+
+import { appConfig } from './app/app.config';
+import { App } from './app/app';
+
+bootstrapApplication(App, {
+  ...appConfig,
+  providers: [
+    ...(appConfig.providers ?? []),
+    importProvidersFrom(HttpClientModule), // Providers de httpClient
+  ],
+})
+  .catch((err) => console.error(err));

@@ -1,0 +1,54 @@
+
+
+.row {
+    display: flex;
+    height: 100%;
+
+    .column {
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+        height: 100%;
+        align-items: center;
+
+        &:first-of-type {
+            border-right: dashed 5px pink;
+        }
+
+        img {
+            width: 80%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+
+        .button_row {
+            margin-top: 1rem;
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+            
+            .button_col {
+                display: flex;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+                max-width: 20vw;
+                
+                button {
+                    background-color: pink;
+                    padding: .25rem 1.5rem;
+                    border-radius: .25rem;
+
+                    &.reload {
+                        padding: .25rem .5rem;
+                    }
+                }
+            }
+        }
+
+        cat-list {
+            width: 80%;
+            height: 100%;
+            overflow: auto;
+        }
+    }
+}

@@ -1,0 +1,11 @@
+<!-- <p>{{cat | json}}</p> --> <!-- importar CommonModule en el .ts -->
+<div class="cat_card">
+    <img [src]="'https://cataas.com/cat/'+cat.getId()+'?position=center'" alt="" class="cat_image">
+    <div class="column">
+        <label *ngFor="let tag of cat.getTags()">{{tag}}</label>
+    </div>
+    <div class="column">
+        <button>Select</button>
+    </div>
+
+</div>

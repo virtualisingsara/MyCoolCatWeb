@@ -1,0 +1,27 @@
+<div class="row">
+  <div class="column">
+      <!-- Si hay cat en profile.ts, pinta una imagen con su url -->
+      <img *ngIf="cat?.getUrl()" [src]="cat?.getUrl()" />
+      <div class="button_row">
+          <div class="button_col">
+        <button class="reload" (click)="getCat()">Reload</button>
+      </div>
+      <span *ngIf="cat?.getTags()?.length ?? 0 > 0">|</span>
+      <div class="button_col">
+        <!-- Para todas las tags de cat en profile.ts, pinta un botón -->
+        <button
+          *ngFor="let tag of cat?.getTags()"
+          (click)="setSelectedTag(tag)"
+        >
+          <!-- Bindear un evento -->
+          {{ tag }}
+          <!-- La tag será el texto dentro del botón -->
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="column">
+<!--     {{ selectedTag }} -->
+    <cat-list [catList]="cats"></cat-list>
+  </div>
+</div>

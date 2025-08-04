@@ -1,0 +1,54 @@
+.cat_card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border: solid 2px black;
+    border-radius: .5rem;
+    height: 200px;
+    width: 98.5%;
+    margin-right: auto;
+    overflow: hidden;
+    
+    img {
+        height: 200px;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+    }
+
+    .column {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+        padding: 0px 5px 0px 0;
+        margin: 5px 0;
+        overflow: auto;
+        height: calc(100% - 10px);
+        width: 50%;
+
+        label {
+            background-color: pink;
+            padding: .25rem;
+            border: solid 2px black;
+            border-radius: .25rem;
+            text-align: center;
+
+            &:first-of-type {
+                margin-top: auto;
+            }
+
+            &:last-of-type {
+                margin-bottom: auto;
+            }
+
+        }
+
+        button {
+            margin: auto;
+background-color: palevioletred;
+border: solid 2px black;
+border-radius: .25rem;
+padding: .25rem .5rem;
+        }
+
+    }
+}
